@@ -1,0 +1,9 @@
+services:
+  xbackbone:
+    image: 
+linuxserver/xbackbone
+:
+3.8.2
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
