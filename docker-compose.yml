@@ -2,5 +2,10 @@ services:
   xbackbone:
     image: linuxserver/xbackbone:3.8.2
     restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "14550:443"
+    volumes:
+      - ./data:/data
     environment:
       TZ: Asia/Shanghai

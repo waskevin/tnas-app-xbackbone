@@ -4,7 +4,7 @@ TOS 应用仓库说明：XBackBone 的容器化部署与应用中心打包准备
 
 ## 应用简介
 
-XBackBone 是一个可在自有 NAS 上运行的容器应用。
+XBackBone 是轻量的自托管文件与媒体分享平台，支持上传文件并生成短链接，可在自有 NAS 上运行。
 
 - 上游项目：https://xbackbone.app/
 - Docker 镜像：linuxserver/xbackbone:3.8.2
@@ -50,5 +50,5 @@ docker run -d --name xbackbone --restart unless-stopped -e TZ=Asia/Shanghai linu
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
-- pp-metadata.json：镜像、版本和架构元数据。
+- app-metadata.json：镜像、版本和架构元数据。
 - docker-compose.yml：基础容器启动示例。
