@@ -45,7 +45,6 @@ docker run -d --name xbackbone --restart unless-stopped -e TZ=Asia/Shanghai linu
 - 上游：https://xbackbone.app/
 - 镜像：https://hub.docker.com/r/linuxserver/xbackbone
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
